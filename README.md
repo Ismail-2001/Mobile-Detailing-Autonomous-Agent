@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# Luxury Auto Detailing - Autonomous Agent 🚗🤖
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, world-class mobile car detailing platform integrated with an autonomous AI agent for booking, qualification, and customer concierge.
 
-Currently, two official plugins are available:
+## ✨ Features
+- **Elite AI Concierge**: Powered by DeepSeek, handling natural language inquiries and bookings.
+- **Autonomous Booking Extraction**: AI automatically structured customer data into JSON and processes bookings.
+- **Premium Design System**: Sophisticated "Midnight & Gold" aesthetic with Framer Motion animations.
+- **Autonomous Pipeline**: Integrates with Supabase for data and Discord for real-time admin alerts.
+- **Fully Responsive**: Optimized for every device.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
+- **Frontend**: React 19, TypeScript, Vite, Tailwind CSS
+- **Animations**: Framer Motion
+- **AI Agent**: DeepSeek API
+- **Database**: Supabase
+- **Notifications**: Discord Webhooks
+- **Deployment**: Vercel
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Prerequisites
+- Node.js (v18+)
+- Supabase Account
+- DeepSeek API Key
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2. Installation
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 3. Environment Variables
+Create a `.env.local` file with:
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_DEEPSEEK_API_KEY=your_deepseek_api_key
+VITE_DISCORD_WEBHOOK_URL=your_discord_webhook_url
 ```
+
+### 4. Run Development Server
+```bash
+npm run dev
+```
+
+## 📦 Deployment
+This project is optimized for **Vercel**. Connect your GitHub repository to Vercel for automatic deployments.
+
+## ⚖️ License
+MIT
